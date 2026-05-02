@@ -23,6 +23,9 @@ It is built so you can open this folder in **Cursor**, customize quickly, and ru
 
 ## Import + Configure (Step-by-step)
 
+If you are completely new, use **`INSTALL_NEWBIE.md`** first for a beginner-friendly walkthrough.
+
+
 ## 0) Prerequisites
 
 You said you already have these running: Ollama, Docker, OpenWebUI, Cursor.
