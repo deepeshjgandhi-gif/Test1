@@ -1,0 +1,18 @@
+{
+  "name": "stock_research_query",
+  "description": "Retrieve grounded stock-research context from local RAG API before final answer generation.",
+  "method": "POST",
+  "url": "http://host.docker.internal:8010/query",
+  "headers": {
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "question": "{{prompt}}",
+    "ticker": "{{ticker}}"
+  },
+  "notes": [
+    "If OpenWebUI runs natively (not in Docker), change url to http://localhost:8010/query.",
+    "Expected response includes `contexts` with score, filename, chunk_index, and text.",
+    "In your system prompt, call this tool first and synthesize answers from returned contexts."
+  ]
+}
