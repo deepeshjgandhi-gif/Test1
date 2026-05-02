@@ -70,8 +70,15 @@ No editing needed for default local setup.
 From project root:
 
 ```bash
-docker compose up -d qdrant
-docker compose up -d api
+cd Test1
+docker compose -f docker-compose.yml up -d qdrant
+docker compose -f docker-compose.yml up -d api
+```
+
+If you prefer one command, use:
+
+```bash
+./scripts/start.sh
 ```
 
 Check they are running:
@@ -150,7 +157,12 @@ Set URL based on where OpenWebUI runs:
 
 ## Common issues
 
-1. **`connection refused` on port 8010**
+1. **`no configuration file provided: not found`**
+   - You are not in the project folder that contains `docker-compose.yml`.
+   - Run `cd Test1` first, then run docker compose again.
+   - Or run `docker compose -f /full/path/to/Test1/docker-compose.yml up -d qdrant api`.
+
+2. **`connection refused` on port 8010**
    - Run `docker compose ps` and make sure `api` is up.
 
 2. **Ollama not reachable from API**

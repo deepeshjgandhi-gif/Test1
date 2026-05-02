@@ -79,8 +79,8 @@ ollama pull nomic-embed-text
 From repo root:
 
 ```bash
-docker compose up -d qdrant
-docker compose up -d api
+docker compose -f docker-compose.yml up -d qdrant
+docker compose -f docker-compose.yml up -d api
 ```
 
 Check API is up:
